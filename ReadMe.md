@@ -18,7 +18,7 @@ Also, I host a tech blog where I post my experiences, projects and learnings on 
 ## Certifications
 
 <details>
-<summary><b>AWS (11 certifications)</b></summary>
+<summary><b>AWS (12 certifications)</b></summary>
 <br>
 
 <p align="center">
@@ -31,6 +31,9 @@ Also, I host a tech blog where I post my experiences, projects and learnings on 
   </a>
   <a href="https://www.credly.com/badges/4bcd8936-4c93-4954-9192-cc34b85da395/public_url">
     <img src="AWS-DOP.png" alt="AWS DevOps Engineer Professional" width="100" />
+  </a>
+  <a href="https://www.credly.com/badges/ac37bfe0-09ba-4d2e-a907-d800deb8e43c/public_url">
+    <img src="AWS-AIP.png" alt="AWS Generative AI Developer Professional" width="100" />
   </a>
   <a href="https://www.credly.com/badges/88b2ae60-14b5-4411-a5e3-db261e731ad3/public_url">
     <img src="AWS-SAP.png" alt="AWS Solutions Architect Professional" width="100" />
